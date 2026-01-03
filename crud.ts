@@ -65,7 +65,7 @@ async function run() {
     //     }
     // })
     
-    // upser user 
+    // upser user find user if not find than update or create user
     // const upsertUser = await prisma.user.upsert({
     //     where: {
     //         email: "arpandey.web@gmail.com",
@@ -80,6 +80,8 @@ async function run() {
     // })
     
     // console.log(upsertUser);
+    
+    
 }
 
 run()
