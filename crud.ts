@@ -1,6 +1,5 @@
 import { prisma } from "./lib/prisma";
 
-
 async function run() {
     // const createUser = await prisma.user.create(
     //     {
@@ -85,3 +84,5 @@ async function run() {
 }
 
 run()
+
+
